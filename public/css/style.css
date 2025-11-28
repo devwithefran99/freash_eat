@@ -1,0 +1,949 @@
+
+/* ========================================================
+   Project Name : Fresheat
+   Author       : Arifur Rahman
+   Created Date : 13-Nov-2025
+   Version      : 1.0
+   Description  : Brief description of what this CSS file does
+   ======================================================== */
+
+:root{
+    --primary-color: #eb0027;
+    --secondary-color: #fc7819;
+    --hover-color: #ffb936;
+    --white-color: #fff;
+    --bg-color: #f5f2eb;
+    --footer-color:#06111c;
+    --dark-color:#000;
+    --gray-color:#555;
+}
+/* ------- Began main css start-------- */
+
+body{
+    font-family: "Epilogue", sans-serif;
+    overflow-x: hidden; /* vertical scroll remove */
+       /* horizontal scroll thakbe jodi lage */
+}
+ul{
+    list-style: none;
+    padding-left: 0;
+}
+a{
+    text-decoration: none;
+}
+
+.container-fluid{
+    max-width: 1580px;
+}
+.btn-primary{
+    background: var(--primary-color);
+    border: none;
+    color: #fff;
+    padding: 13px 35px;
+    border-radius: 0;
+    font-weight: 600;
+}
+.btn-primary:hover{
+    background: var(--secondary-color);
+    color: #fff;
+}
+
+/* -------- End main css start-------- */
+
+/* ---------- Headaer section started now --------- */
+header{
+    background: var(--primary-color);
+}
+.header-social ul{
+    margin-top: 15px;
+}
+.header-social ul li a{
+    color: var(--white-color);
+    margin-right: 20px;
+    
+}
+.header-social ul li{
+    margin-right: 20px;
+    color: var(--white-color);
+}
+.header-contact span{
+    color: var(--white-color);
+    margin-right: 15px;
+    margin-top: 15px;
+    font-size: 25px;
+}
+.header-contact a{
+    color: var(--white-color);
+    font-weight: 600;
+    margin-top: 10px;
+}
+.nav-icon span i{
+    margin-right: 25px;
+    font-size: 25px;
+    color: #eb0027;
+    margin-top: 5px;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    border: 1px solid #eb0027;
+    border-radius: 50%;
+    text-align: center;
+}
+.primary-menu li .active{
+    color: #eb0027;
+}
+.primary-menu li a{
+    color: #000;
+    font-weight: 600;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+
+}
+.primary-menu li a:hover{
+    color: var(--primary-color);
+}
+
+/* ---------- Headaer section end now --------- */
+
+/* ================ hero section start-------------- */
+ .hero {
+      position: relative;
+      height: 85vh;
+      background: url('/img/bannerBG1_1.jpg') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: left;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+    }
+    
+    .carousel-inner {
+      z-index: 2;
+        width: 100%; 
+    }
+    .carousel-item {
+      padding: 100px 0;
+       background-image: url('/img/ctaShape1_2.png');
+        background-position: bottom left;
+        background-repeat: no-repeat;
+    }
+    .hero h1 {
+      font-size: 6rem;
+      font-weight: 700;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      margin-top: 15px;
+      max-width: 500px;
+    }
+    .hero img {
+      width: 650px;
+      border-radius: 15px;
+    }
+
+    .float-image img{
+         animation: float 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes float {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-45px);
+    }
+}
+
+/* ================ hero section end-------------- */
+
+/* ================  Image slick section start================= */
+.dish-text h2{
+    font-weight: 800;
+    font-size: 48px;
+}
+.dish-text p{
+    color: #555;
+}
+.slick{
+    background: var(--bg-color);
+    background-image: url('/img/bestFoodItemsShape1_1.png');
+    background-repeat: no-repeat;
+    background-position: left;
+}
+
+.slick-content{
+    background: rgba(255, 255, 255, 0.8);
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    position: relative;
+}
+
+.circle-shape{
+    position: absolute;
+    top: 15px;
+    left: 4.6%;
+   width: 91%;
+
+}
+.circle-shape img{
+    animation: ghura 17s linear infinite; /* ঘূর্ণন অ্যানিমেশন */
+}
+@keyframes ghura {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+.slick-text h4{
+    font-weight: 700;
+}
+.slick-text p{
+    color: #555;
+}
+.slick-text span{
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+
+ .slider img {
+    width: 70%;
+    height: auto;
+    text-align: center;
+    margin: auto;
+  }
+  .slider {
+    margin: 50px auto;
+    width: calc(90% + 20px); /* gap adjust */
+  }
+  .slider .slick-slide {
+    margin: 0 10px; /* slide এর মাঝে gap */
+  }
+/* ================  Image slick section end================= */
+
+/* =================== offer section start ================ */
+.offer-section{
+    background: var(--bg-color);
+    background-image: url('/img/pizza-shape.png');
+    background-position: right top;
+    background-repeat: no-repeat;
+}
+.offer-container{
+    max-width: 1815px;
+}
+.offer-content{
+    background-image: url('/img/offerBG1_1.jpg');
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover;
+    padding: 20px 50px;
+}
+.offer-con{
+    padding: 29px 50px;
+}
+.offer-text{
+    margin-top: 40px;
+}
+.offer-text h5{
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 13px;
+}
+.offer-text h3{
+    color: #fff;
+    font-weight: 800;
+}
+.offer-text h6{
+    color: var(--secondary-color);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.offer-image{
+    padding-right: 0 ;
+}
+/* ==================== offer section end ================== */
+
+/* ================== Flavour section start ================= */
+
+
+.flav-container{
+    max-width: 1915px;
+}
+.flavour-image-one{
+    margin-right: 5px;
+    position: relative;
+}
+.circle-image{
+    position: absolute;
+    bottom: 100px;
+    left: 35%;
+}
+
+.circle-image img{
+     animation: ghura 17s linear infinite; /* ঘূর্ণন অ্যানিমেশন */
+}
+@keyframes ghura {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+.flavour-image-two{
+    margin-left: 29px;
+    position: relative;
+}
+.circle-image-two{
+    position: absolute;
+    bottom: 100px;
+    right: 35%;
+}
+.circle-image-two img{
+     animation: ghura 17s linear infinite; /* ঘূর্ণন অ্যানিমেশন */
+}
+@keyframes ghura {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+.about-content{
+    
+    margin-top: 200px;
+}
+.about-content h5{
+    color: var(--secondary-color);
+    font-size: 16px;
+    font-weight: 700;
+}
+.about-content h1{
+    font-weight: 800;
+}
+.about-content p{
+    color: #555;
+}
+/* ================== Flavour section end ================= */
+
+/* =========== dishes section start ================== */
+.dishes-head h1{
+    font-size: 40px;
+    font-weight: 800;
+}
+.dishes-head h5{
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--secondary-color);
+}
+.dishes-section{
+    background: var(--bg-color);
+    background-image: url('/img/bestFoodItemsShape1_2.png');
+    background-repeat: no-repeat;
+    background-position: right center;
+}
+.card{
+    padding: 15px 0;
+    border: none;
+    border-radius: 10px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+
+
+.card-body a h4{
+    font-weight: 700;
+    color: #000;
+}
+.card-body p{
+    color: #555;
+}
+.card-body span{
+    font-size: 22px;
+    color: #eb0027;
+    font-weight: 700;
+}
+/* =========== dishes section end ================== */
+
+/* -=========== Pizza section start ============= */
+
+.pizza-section{
+    background: url('/img/ctaBG1_1.jpg') no-repeat center;
+    padding: 78px 0;
+}
+.pizza-image img{
+    animation: corner 3s ease-in-out infinite alternate;
+}
+@keyframes corner {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(45px);
+    }
+}
+.pizza-content{
+    margin-top: 70px;
+}
+.pizza-content h5{
+    color: var(--secondary-color);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.pizza-content h1{
+    color: #fff;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+.pizza-content h4{
+    color: var(--primary-color);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+/* -=========== Pizza section end ============= */
+
+
+/* =============  Modal popup subcription form start ========== */
+
+.modal-backdrop.show {
+      opacity: 0.6;
+ }
+ .modal-content{
+    background: #ffffff;
+    border-radius: 0;
+    
+ }
+ .modal-header h5{
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 25px;
+    background: var(--primary-color);
+    padding: 10px 15px;
+    border-radius: 5px;
+ }
+ .modal-body form input{
+    border-radius: 0;
+    border: 1px solid var(--primary-color);
+    background: transparent;
+ }
+ .modal-body form input:focus{
+    background: #000;
+    box-shadow: none;
+    color: #000000;
+ }
+ .modal-body form input::placeholder{
+    color: #000000;
+ }
+ .modal-body .form-check label{
+    color: #000000;
+ }
+ .modal-body p{
+    color: #000000;
+ }
+
+ /* ============= Modal popup subcription form end ============== */
+
+ /* ============ Menu section start ========== */
+ .menu-section{
+    background: var(--bg-color);
+
+    background-image: url('/img/burger-shape.png');
+    background-repeat: no-repeat;
+    background-position: center left;
+ }
+ .menu-container{
+    background: #fff;
+    padding: 30px 30px;
+    border-radius: 10px;
+ }
+.all-item{
+    border-left: 1px solid #ddd;
+}
+ .menu-item{
+    text-align: center;
+    justify-content: center;
+    border-bottom: 1px solid #ddd;
+ }
+ .menu-item li{
+    flex: 1 1 auto;
+ }
+ .menu-item li a{
+    color: #000;
+    font-size: 22px;
+    font-weight: 700;
+    border-right: 1px solid #ddd;
+    transition: .3s;
+ }
+ .menu-item li a:hover{
+    color: var(--primary-color);
+ }
+ .menu-item li a.active{
+    color: var(--primary-color);
+ }
+ .menu-content .menu-text h4,h5{
+    font-weight: 700;
+ }
+ .menu-content .menu-text h5{
+    margin-top: 15px;
+ }
+.menu-content .menu-text p{
+    color: #555;
+}
+ /* ============ Menu section  end ========== */
+
+ /* =========== Text animation start ============ */
+ .text-animation {
+  width: 100%;
+  background: var(--bg-color);
+  color: #fff;
+  overflow: hidden;
+  white-space: nowrap;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  padding: 100px 0;
+  background-image: url('/img/popularDishesShape1_2.png');
+  background-repeat: no-repeat;
+  background-position: right top;
+}
+
+.ticker-wrap {
+  display: inline-block;
+  padding-left: 100%; /* space before first text */
+  animation: moveRight 45s linear infinite;
+}
+
+.ticker-wrap span {
+  padding: 0 40px;
+  font-size: 90px;
+  color: #bcb8b1;
+  font-weight: 800;
+  transition: .4s;
+}
+.ticker-wrap span:hover{
+    color: var(--primary-color);
+    text-decoration: underline;
+}
+/* Animation left → right continuous */
+@keyframes moveRight {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-100%); 
+}
+}
+
+ /* =========== Text animation end ============ */
+
+ /* discunt section start  ==================== */
+ .discount{
+    background: var(--bg-color);
+    padding-bottom: 80px;
+ }
+ .discount-container{
+    max-width: 1825px;
+    background-image: url('/img/timerBg.png');
+    background-repeat: no-repeat;
+    background-position: bottom;
+    
+ }
+ .dis-image img{
+    margin-left: 30%;
+    margin-top: 100px;
+ }
+
+ .countdown-section{
+    background: rgba(255, 255, 255, 0.2);
+    max-width: 500px;
+    padding: 50px 30px;
+    margin-top: 100px;
+ }
+ .countdown-section a{
+    margin-top: 30px;
+    text-align: center;
+ }
+.countdown-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.countdown-content h2{
+    color: var(--white-color);
+    font-weight: 700;
+}
+.countdown-content p{
+    color: var(--white-color);
+}
+.time {
+    background: var(--secondary-color);
+    padding: 20px 25px;
+    border-radius: 10px;
+    min-width: 80px;
+}
+
+.time span {
+    font-size: 32px;
+    font-weight: bold;
+    display: block;
+    color: var(--white-color);
+}
+
+.time small {
+    font-size: 14px;
+    opacity: 0.8;
+    color: var(--white-color);
+}
+
+ /* discunt section end  ==================== */
+
+ /* ========== chef section start =========== */
+ .chef-section{
+    background: var(--bg-color);
+    padding: 30px 0;
+    background-image: url('/img/chefeShape1_1.png');
+    background-repeat: no-repeat;
+    background-position: top left;
+ }
+.card-title{
+    font-weight: 700;
+    color: var(--primary-color);
+}
+.card-img-top{
+    width: 280px;
+}
+ /* ========== chef section end =========== */
+
+ /* ========== blog section start============= */
+ .blog-section{
+    background: var(--bg-color);
+    background-image: url('/img/burger-shape.png');
+    background-repeat: no-repeat;
+    background-position: left;
+ }
+  .blog img {
+    width: 100%;
+    height: auto;
+  }
+  .blog {
+    margin: 50px auto;
+    width: calc(90% + 20px); /* gap adjust */
+  }
+  .blog .slick-slide {
+    margin: 0 10px; /* slide এর মাঝে gap */
+  }
+
+  .blog-card{
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+    
+  }
+ .blog-img{
+    width: 375px;
+    height: 245px;
+    overflow: hidden;
+ }
+  .blog-card img{
+    transition: .4s;
+  }
+  .blog-card:hover img{
+    transform: scale(1.1);
+  }
+
+  .blog-card:hover{
+    background: var(--white-color);
+    color: #000;
+  }
+  .blog-card h4{
+    font-weight: 700;
+    color: #000;
+  }
+  .blog-card a{
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--primary-color);
+    transition: .4s;
+  }
+  .blog-card a:hover{
+    color: var(--primary-color);
+    letter-spacing: 2px;
+    text-decoration: underline;
+  }
+ /* ========== blog section end============= */
+
+ /* ============= Gallery section start ============  */
+ .gallery-section{
+    background: var(--bg-color);
+ }
+ .gallery img {
+    width: 100%;
+    height: auto;
+  }
+  
+  .gallery .slick-slide {
+    margin: 0 10px; /* slide এর মাঝে gap */
+  }
+ /* ============= Gallery section end ============  */
+
+ /* ========== Contact section start ============= */
+ .contact-card{
+    padding: 30px 10px;
+    border: 1px solid var(--primary-color);
+ }
+ .contact-info{
+    background: var(--bg-color);
+ }
+ .contact-card h4{
+    font-weight: 700;
+    font-size: 22px;
+ }
+ .contact{
+    background: var(--bg-color);
+
+ }
+ .contact-form{
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    background: var(--white-color);
+ }
+ .contact-form h2{
+    font-size: 30px;
+    font-weight: 700;
+ }
+ /* ========== Contact section end ============= */
+
+ /* footer section start ========= */
+ footer{
+    background: var(--footer-color);
+    padding: 120px 0;
+    background-image: url('/img/footerShape1_4.png');
+    background-repeat: no-repeat;
+    background-position: top right;
+ }
+ .footer-social ul{
+
+    margin-top: 20px;
+ }
+ .footer-social ul li a{
+    color: var(--white-color);
+    margin-right: 18px;
+    font-size: 22px;
+    transition: .3s;
+ }
+ .footer-content p{
+    color: var(--white-color);
+    margin-top: 20px;
+ }
+ .footer-social ul li a:hover{
+    color: var(--primary-color);
+ }
+ .quick-links h4{
+    color: var(--white-color);
+    font-weight: 700;
+    margin-bottom: 28px;
+ }
+ .quick-links ul li{
+    margin-bottom: 17px;
+ }
+ .quick-links ul li a{
+    color: var(--white-color);
+    transition: .4s;
+ }
+ .quick-links ul li a:hover{
+    color: var(--primary-color);
+    letter-spacing: 2px;
+ }
+ .footer-contact h4{
+    color: var(--white-color);
+    font-weight: 700;
+    margin-bottom: 28px;
+ }
+ .footer-contact ul li{
+    color: var(--white-color);
+    margin-bottom: 17px;
+ }
+ .footer-contact ul li span{
+    color: var(--secondary-color);
+    font-weight: 700;
+ }
+
+ .footer-bottom{
+    background: var(--primary-color);
+    color: var(--white-color);
+    padding: 20px 0;
+    text-align: center;
+ }
+ /* footer section end ========= */
+
+ /* ========== exclusive section start =========== */
+ .exclusive{
+    background: url('/img/breadcumb.jpg') no-repeat top center;
+    padding: 130px 0;
+ }
+ .ex-content{
+    text-align: center;
+ }
+ .ex-content h1{
+    color: var(--white-color);
+    font-size: 70px;
+    font-weight: 800;
+ }
+ .ex-content a{
+    color: var(--white-color);
+    font-size: 20px;
+    transition: .4s;
+ }
+ .ex-content a:hover{
+    color: var(--primary-color);
+ }
+ .ex-content span{
+    color: var(--primary-color);
+    font-size: 20px;
+ }
+ /* ========== exclusive section end =========== */
+
+ /* =========== backend view start ============ 
+    =========== All item section ==============
+ */
+.bkall-items{
+    background: var(--bg-color);
+}
+ .single-btn span{
+    color: var(--white-color);
+ }
+.single-items{
+    background: var(--bg-color);
+}
+.single-container{
+    background: var(--white-color);
+    padding: 50px 50px;
+    border-radius: 10px;
+}
+ .single-content-image{
+    background: var(--bg-color);
+    padding: 55px 5px;
+    border-radius: 15px;
+    text-align: center;
+    margin-right: 30px;
+    position: relative;
+ }
+ .single-shape img{
+    position: absolute;
+    top: 49px;
+    left: 170px;
+    animation: shape 17s linear infinite; /* ঘূর্ণন অ্যানিমেশন */
+ }
+@keyframes shape {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+ .single-shape img{
+  
+    height: 245px;
+ }
+ .single-content-image img{
+    width: 230px;
+ }
+ .single-card{
+    padding: 55px 40px;
+    border-radius: 10px;
+    box-shadow: none;
+    border: 1px solid #ddd;
+ }
+ .single-text h2{
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 30px;
+ }
+ .text-two h3{
+    font-weight: 700;
+    color: var(--primary-color);
+ }
+ .single-text p{
+    color: var(--gray-color);
+    margin-bottom: 20px;
+ }
+ .product-des h2{
+    font-weight: 700;
+    margin-bottom: 20px;
+ }
+ .product-des p{
+    color: var(--gray-color);
+ }
+
+/* ============= All itms section end ========== */
+
+/* ========== Sign up section start =========== */
+ .order-form{
+    background: url('/img/15.jpg') no-repeat center;
+    background-size: cover;
+   
+ }
+.order-content h1{
+    font-size: 70px;
+    font-weight: 800;
+    color: var(--white-color);
+}
+.order-content h5{
+    color: var(--white-color);
+    font-weight: 700;
+}
+
+.reserve-card{
+    padding: 30px 40px;
+    border-radius: 5px;
+}
+.card-header{
+    background: none;
+    border-bottom: none;
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--primary-color);
+}
+.reserve-card form .form-group input{
+    padding: 10px 10px;
+    background: #f2f2f2;
+    border: none;
+    border-radius: 0;
+    
+}
+
+.reserve-card form .form-group input:focus{
+    border: 1px solid #eb0027;
+    box-shadow: none;
+}
+
+
+.reserve-card .form-select{
+    padding: 10px 10px;
+    height: 45px;
+    background: #f2f2f2;
+    border-radius: 0;
+    border: none;
+}
+
+.reserve-card .form-select:focus{
+     border: 1px solid #eb0027;
+    box-shadow: none;
+}
+.reserve-card form textarea{
+    border: none;
+    background: #f2f2f2;
+    border-radius: 0;
+}
+.reserve-card form textarea:focus{
+    border: 1px solid var(--primary-color);
+    box-shadow: none;
+}
