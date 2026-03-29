@@ -728,8 +728,18 @@ header{
     background-repeat: no-repeat;
     background-position: top right;
  }
- .footer-social ul{
+ .footer-dev a {
+  color: var(--mainTextColor);
+  text-decoration: none;
+  margin-left: 5px;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
 
+.footer-dev a:hover {
+  transform: translateY(-2px);
+}
+ .footer-social ul{
     margin-top: 20px;
  }
  .footer-social ul li a{

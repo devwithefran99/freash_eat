@@ -210,8 +210,8 @@
 <section class="footer-bottom">
     <div class="container">
         <div class="row">
-            <div class="col">
-                <p>&copy; All Copyright 2025 by Arifur Rahman</p>
+            <div class="col footer-dev">
+               <p>© 2026 | All Rights Reserved.Powered by<a href="#"><span><i class="fa-solid fa-code"></i> devwithefran</span></a> </p>
             </div>
         </div>
     </div>
